@@ -1,1 +1,1 @@
-Welcome to the projectes wiki!
+Welcome to the Halloween project wiki!
